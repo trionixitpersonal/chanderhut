@@ -1,0 +1,9 @@
+/* Reset default Vite styles - Bootstrap and custom styles handle everything */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}

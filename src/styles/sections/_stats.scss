@@ -1,0 +1,144 @@
+.ul-stats {
+    background-color: var(--ul-black);
+    position: relative;
+    z-index: 1;
+
+    &::before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        inset: 0;
+        background: url(../img/stats-events-bg-shape.svg) no-repeat center top/cover;
+        mix-blend-mode: multiply;
+        opacity: 40%;
+    }
+
+    &-item {
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        padding: 15px;
+        aspect-ratio: 1/1;
+        border-radius: 999px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background: no-repeat center center/cover;
+        background-image: url(../img/stat-bg.png);
+        transition: 0.4s ease;
+        position: relative;
+        z-index: 1;
+        color: var(--white);
+
+        &::before {
+            position: absolute;
+            content: "";
+            inset: 0;
+            transition: 0.3s ease;
+            z-index: -1;
+            border-radius: 50%;
+            background-color: var(--ul-black);
+        }
+
+        &:hover {
+            border-color: transparent;
+
+            &::before {
+                opacity: 0.6;
+            }
+        }
+
+        i {
+            font-size: clamp(50px, 3.15vw, 60px);
+        }
+
+        .number {
+            font-weight: 700;
+            font-size: clamp(30px, 2.10vw, 40px);
+            line-height: 0.7;
+            padding: clamp(20px, 1.58vw, 30px) 0;
+            font-family: var(--font-quicksand);
+
+            @include xxs {
+                padding: clamp(14px, 1.58vw, 30px) 0;
+            }
+        }
+
+        .txt {
+            font-weight: 500;
+        }
+    }
+
+    // Center the section heading
+    .ul-section-heading {
+        justify-content: center;
+        text-align: center;
+
+        .left {
+            text-align: center;
+        }
+    }
+
+    // Ensure Bootstrap row displays as flex and columns work correctly
+    &-wrapper {
+        .row {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            margin-right: calc(var(--bs-gutter-x) * -0.5);
+            margin-left: calc(var(--bs-gutter-x) * -0.5);
+            margin-top: calc(var(--bs-gutter-y) * -1);
+        }
+
+        .col {
+            padding-right: calc(var(--bs-gutter-x) * 0.5);
+            padding-left: calc(var(--bs-gutter-x) * 0.5);
+            margin-top: var(--bs-gutter-y);
+        }
+
+        // Bootstrap row-cols responsive classes - these override default col width
+        .row-cols-2 > * {
+            flex: 0 0 auto;
+            width: 50%;
+        }
+
+        @media (min-width: 576px) {
+            .row-cols-sm-3 > * {
+                flex: 0 0 auto;
+                width: 33.33333333%;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .row-cols-md-4 > * {
+                flex: 0 0 auto;
+                width: 25%;
+            }
+        }
+
+        @media (max-width: 479px) {
+            .row-cols-xxs-1 > * {
+                flex: 0 0 auto;
+                width: 100%;
+            }
+        }
+    }
+
+    // First stats item - Total Happy Children
+    &-wrapper .col:first-child .ul-stats-item {
+        background-image: url(../../Images/stat-children.webp);
+    }
+
+    // Second stats item - Total Our Volunteer
+    &-wrapper .col:nth-child(2) .ul-stats-item {
+        background-image: url(../../Images/stat-volunteer.jpeg);
+    }
+
+    // Third stats item - Our Products & Gifts
+    &-wrapper .col:nth-child(3) .ul-stats-item {
+        background-image: url(../../Images/stat-gift.jpeg);
+    }
+
+    // Fourth stats item - Worldwide Donor
+    &-wrapper .col:nth-child(4) .ul-stats-item {
+        background-image: url(../../Images/stst-donor.jpeg);
+    }
+}
