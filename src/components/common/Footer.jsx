@@ -80,7 +80,7 @@ const Footer = () => {
           <div className="ul-footer-middle-wrapper wow animate__fadeInUp">
             <div className="ul-footer-about">
               <Link to="/">
-                <img src="/public/assets/logo/Chanderhut_logo_large.png" alt="logo" className="logo" />
+                <img src="/assets/logo/Chanderhut_logo_large.png" alt="logo" className="logo" />
               </Link>
               <p className="ul-footer-about-txt">
                 Phasellus ultricies aliquam volutpat ullamcorper laoreet neque,
@@ -229,7 +229,7 @@ const Footer = () => {
             <div className="ul-footer-bottom-right">
               <span className="ul-footer-developer-text">Developed and Maintained By</span>
               <a href="https://clickbit.com.au/" target="_blank" rel="noopener noreferrer" className="ul-footer-developer-link">
-                <img src="/public/assets/logo/clickbit_logo_large.png" alt="Clickbit" className="ul-footer-developer-logo" />
+                <img src="/assets/logo/Chanderhut_logo_large.png" alt="Clickbit" className="ul-footer-developer-logo" />
               </a>
             </div>
           </div>
