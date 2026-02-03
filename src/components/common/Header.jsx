@@ -11,7 +11,7 @@ const Header = () => {
         <div className="ul-header-bottom-wrapper ul-header-container">
           <div className="logo-container">
             <Link to="/" className="d-inline-block">
-              <img src="/assets/logo/Chanderhut_logo_large.png" alt="logo" className="logo" />
+              <img src="/assets/logo/1.png" alt="logo" className="logo" />
             </Link>
           </div>
 
@@ -47,7 +47,7 @@ const Header = () => {
               <ChevronsRight />
               Donation Now
             </Link>
-            <button 
+            <button
               className="ul-header-sidebar-opener d-lg-none d-inline-flex"
               aria-label="Open menu"
             >
