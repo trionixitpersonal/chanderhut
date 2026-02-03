@@ -45,7 +45,7 @@ const Header = () => {
             </button>
             <Link to="/contact" className="ul-btn d-sm-inline-flex d-none" data-discover="true">
               <ChevronsRight />
-              Donation Now
+              Donate Now
             </Link>
             <button
               className="ul-header-sidebar-opener d-lg-none d-inline-flex"
